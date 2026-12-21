@@ -5,7 +5,7 @@ DeepSeek Harness 与本机 GPT-SoVITS 之间的桥接插件。
 只做请求转发与音频落盘，**不启动推理服务、不修改系统、不注入界面**。
 
 - 版本：`0.3.0`
-- 协议：MIT
+- 协议：MITNC-1.0（MIT + NO CLAUDE）
 
 ## 解决的问题
 

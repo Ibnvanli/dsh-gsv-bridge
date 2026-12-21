@@ -2,7 +2,7 @@
   "name": "dsh-gsv-bridge",
   "version": "0.3.0",
   "description": "DSH ↔ 本机 GPT-SoVITS 桥：自动探测 api.py/api_v2 端口、界面朗读按钮、失败日志。",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "keywords": [
     "deepseek-harness",
